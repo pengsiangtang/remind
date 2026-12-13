@@ -1,0 +1,15 @@
+# Python environment and compiled files (rebuilt by install.ps1 on each computer)
+.venv/
+__pycache__/
+*.pyc
+
+# Personal data never belongs in the repo (Remind keeps it in %LOCALAPPDATA%\Remind)
+*.db
+*.db-journal
+*.log
+
+# Editor and Windows clutter
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
